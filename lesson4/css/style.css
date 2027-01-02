@@ -1,0 +1,46 @@
+body {
+  font-family: sans-serif
+}
+
+.form {
+margin: 40px;
+width: 400px;
+}
+
+fieldset {
+  border-radius: 5%;
+  background-color: rgba(243, 241, 239, 0.957);
+}
+
+label {
+  font-size: medium;
+}
+
+h2 {
+font-size: larger;
+}
+
+input {
+  display: block;
+  padding-bottom: 20px;
+  margin: 10px;
+  border-radius: 10%;
+}
+
+textarea {
+  display: block;
+  resize: vertical ;
+  width: 200px;
+  min-height: 50px;
+  max-height: 200px;
+}
+
+.checkbox {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.button {
+display: block;
+cursor: pointer;
+}
